@@ -1,0 +1,22 @@
+# CPU-only PyTorch
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0+cpu
+
+# RAG and machine learning
+sentence-transformers==6.3.0
+chromadb==1.5.9
+rank-bm25==0.2.2
+
+# Document processing
+pypdf==7.4.2
+
+# Application and LLM integration
+streamlit==1.69.0
+google-genai==3.12.0
+python-dotenv==1.2.5
+
+# Data processing
+pandas==3.1.2
+
+# Testing
+pytest==9.2.0
